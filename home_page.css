@@ -1,0 +1,374 @@
+/* 基础样式：统一页面默认样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 顶部导航栏样式 */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px 0;
+}
+
+.header-container {
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 96px;
+    font-weight: bold;
+    color: #3d5b80;
+}
+
+.logo-sub {
+    font-size: 36px;
+    font-weight: 500;
+    color: #678ebd;
+    line-height: 1.2;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 图片轮播区样式 */
+.image-slider-section {
+    padding: 60px 0;
+    background-color: #f0f2f5;
+    position: relative;
+}
+
+.slider-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+    color: #1a5fb4;
+    font-weight: 300;
+}
+
+.slider-wrapper {
+    position: relative;
+    height: 700px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.slider-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.slider-slide.active {
+    opacity: 1;
+}
+
+.slider-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide-caption {
+    position: absolute;
+    top: 75%; /* 从顶部开始定位 */
+    left: 0;
+    right: 0;
+    background: transparent;
+    color: white;
+    padding: 30px 20px 20px;
+    text-align: center;
+}
+
+.slide-caption h3 {
+    font-size: 40px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.slide-caption p {
+    font-size: 25px;
+    opacity: 0.9;
+}
+
+/* 导航箭头 */
+.slider-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    color: #1a5fb4;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.slider-nav:hover {
+    background: white;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.slider-prev {
+    left: 30px;
+}
+
+.slider-next {
+    right: 30px;
+}
+
+/* 指示器 */
+.slider-indicators {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.slider-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.slider-indicator.active {
+    background: white;
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 内容板块样式 */
+.content-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.content-grid {          /*4个卡片横向排列*/
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.content-card {          /*4个卡片的而基础样式*/
+     flex: 1;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.content-card:hover {            /*鼠标放在卡片上的动态效果*/
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {        /*卡片内的图形容器*/
+    height: 160px;
+    overflow: hidden;
+}
+
+.card-image img {     /*图片本身的样式*/
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.content-card:hover .card-image img {      /*鼠标放在图片上的效果*/
+    transform: scale(1.05);     
+}
+
+.card-content {           /*卡片内文字+链接*/
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {     /*卡片标题*/
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1a5fb4;
+}
+
+.card-text {            /*卡片正文*/
+    flex: 1; /* 文本区域自动扩展 */
+    margin-bottom: 20px;
+}
+
+.card-link {          /*卡片链接*/
+    align-self: flex-start; /* 链接左对齐 */
+    color: blue;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+    margin-top: auto; /* 推到底部 */
+    }
+
+.card-link:hover {
+    color: #e63946;        
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 页脚样式 */
+footer {
+    background-color: #5a8ac4;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.footer-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 竖向链接容器 */
+.footer-links-vertical {
+    display: flex;
+    flex-direction: column;  /* 关键：竖向排列 */
+    align-items: center;     /* 水平居中 */
+    gap: 30px;              /* 链接之间的间距 */
+    flex-wrap: wrap;     
+}
+
+/* 单个链接样式 */
+.footer-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;              /* 图标和文字间距 */
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 12px 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    width: 700px;           /* 固定宽度，保持整齐 */
+    justify-content: flex-start; /* 内容左对齐 */
+}
+
+/* 悬停效果 */
+.footer-link:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateX(10px); /* 悬停时向右移动 */
+}
+
+/* 图标样式 */
+.link-icon {
+    font-size: 18px;
+    width: 20px;            /* 固定图标宽度 */
+    text-align: center;
+}
+
+/* 文字样式 */
+.link-text {
+    flex: 1;                /* 占据剩余空间 */
+}
